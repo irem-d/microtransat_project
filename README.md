@@ -25,12 +25,4 @@ How to run:
    dotnet run
    -> Reads the latest log file and outputs decision and motor commands.
 
-GitHub upload example:
-   git init
-   git add .
-   git commit -m "Initial commit - Python + C# MicroTransat"
-   git branch -M main
-   git remote add origin git@github.com:USERNAME/REPO.git
-   git push -u origin main
 
-Note: I cannot push to your GitHub account. Provide repo details for exact commands.
